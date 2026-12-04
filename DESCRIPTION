@@ -1,0 +1,29 @@
+Package: codaviz
+Title: Compositional Data Visualisation
+Version: 0.0.0.9000
+Authors@R: 
+    person("Luke", "Hannan", , "luke@lukehannan.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-8217-843X"))
+Description: The codaviz package provides tools for creating informative
+    visualisations of compositional data. It has a particular focus on
+    visualising changes over time in compositional datasets, also known as
+    longitudinal compositional data.
+License: MIT + file LICENSE
+URL: https://github.com/luhann/codaviz
+BugReports: https://github.com/luhann/codaviz/issues
+Imports: 
+    data.table,
+    ggplot2,
+    grid,
+    methods,
+    stats,
+    tools,
+    vegan
+Suggests: 
+    ggrepel,
+    phyloseq,
+    plotly,
+    tinytest
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1
